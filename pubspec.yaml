@@ -1,0 +1,81 @@
+name: shkar
+description: Sheekar E-Learning App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: any
+  firebase_auth: any
+  cloud_firestore: any
+  firebase_messaging: any
+  firebase_analytics: any
+  provider: any
+  go_router: any
+  url_launcher: ^6.2.5
+  video_player: ^2.8.3
+  chewie: ^1.8.1
+  flutter_native_splash: ^2.4.0
+  animated_splash_screen: ^1.3.0
+  flutter_bloc: any
+  equatable: any
+  cached_network_image: any
+  shimmer: any
+  lottie: any
+  intl: any
+  flutter_pdfview: any
+  image_picker: any
+  flutter_stripe: any
+  flutter_localizations:
+    sdk: flutter
+  fl_chart: ^1.2.0
+  image_picker_web: ^4.0.0
+  http: ^1.6.0
+  translator: ^1.0.4+1
+  shared_preferences: ^2.5.5
+  file_picker: ^8.1.2
+  google_sign_in: ^6.2.1
+  fastpay_merchant: ^1.3.0
+  fib_online_payment: ^1.1.2
+  reorderables: ^0.6.0
+  flutter_math_fork: ^0.7.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+  flutter_launcher_icons: any
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  web:
+    generate: true
+    image_path: "assets/images/icon.png"
+  image_path: "assets/images/icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#0D1B6E"
+  adaptive_icon_foreground: "assets/images/icon.png"
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+flutter_native_splash:
+  color: "#0061AF"
+  color_dark: "#000D6B"
+  image: assets/images/icon.png
+  image_dark: assets/images/icon.png
+  android: true
+  ios: true
+  web: false
+  fullscreen: true
+  android_12:
+    image: assets/images/icon.png
+    color: "#0061AF"

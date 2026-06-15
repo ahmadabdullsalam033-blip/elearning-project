@@ -1,0 +1,45 @@
+{
+    "name": "شیکار ئەکادیمی",
+    "short_name": "Sheekar",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0061AF",
+    "theme_color": "#0061AF",
+    "description": "شیکار ئەکادیمی - فێربە، گەشەبکە، بەرزبە",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "categories": ["education"],
+    "lang": "ku",
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "screenshots": [
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "form_factor": "narrow"
+        }
+    ]
+}

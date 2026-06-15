@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "786895137312",
+    "project_id": "shkar-35e4e",
+    "storage_bucket": "shkar-35e4e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:786895137312:android:aab03e75f1641021b4ea45",
+        "android_client_info": {
+          "package_name": "com.example.shkar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "786895137312-8j6t95l015d370attoroil1pv3uflb5k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFdypll88iLzYw7NixMTvoK2iYYuGB8dg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "786895137312-8j6t95l015d370attoroil1pv3uflb5k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
